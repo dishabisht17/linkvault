@@ -2,7 +2,13 @@
 
 > Shorten long URLs into clean links and track every click — your own personal Bitly.
 
-**Live demo →** [your-app.vercel.app](https://your-app.vercel.app)
+**Live demo →** **Live demo →** https://linkvault-mu-liart.vercel.app
+
+**Demo login:**
+- Email: `demo@linkvault.com`
+- Password: `demo123`
+
+**Demo video →** https://www.loom.com/share/b979686a04a249809b4a4ce197ca531f
 
 ## Features
 
